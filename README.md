@@ -1,6 +1,6 @@
 # Hi, I'm Devi Sri Prasad 👋
 
-### B.Tech Computer Science & Engineering | Aspiring Software Developer
+### B.Tech INFORMATION TECHNOLOGY & Engineering | Aspiring Software Developer
 
 I'm passionate about building practical applications, exploring Artificial Intelligence, and solving real-world problems through technology.
 
