@@ -61,4 +61,4 @@ Interested in Full Stack Development, Artificial Intelligence, Machine Learning,
 
 - Portfolio: [https://devisriprasaduddanti.netlify.app/](https://devisriprasaduddanti.netlify.app/)
 - GitHub: [https://github.com/Devisriprasad75](https://github.com/Devisriprasad75)
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: https://www.linkedin.com/in/devi-sri-prasad-uddanti-b5a928345
