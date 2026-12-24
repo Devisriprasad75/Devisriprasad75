@@ -1,10 +1,14 @@
-                                                           # Hi, I'm Devi Sri Prasad 👋
+ <div align="center">
+
+# Hi, I'm Devi Sri Prasad 👋
 
 ### Final-Year Information Technology Student | Aspiring Software Developer
 
 Interested in Full Stack Development, Artificial Intelligence, Machine Learning, and building practical software solutions.
 
 [Portfolio](https://devisriprasaduddanti.netlify.app/) • [LinkedIn](ADD_YOUR_LINKEDIN_URL)
+
+</div>
 
 ---
 
