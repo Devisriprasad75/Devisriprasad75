@@ -1,48 +1,60 @@
 # Hi, I'm Devi Sri Prasad 👋
 
-### B.Tech INFORMATION TECHNOLOGY & Engineering | Aspiring Software Developer
+### Final-Year Information Technology Student | Aspiring Software Developer
 
-I'm passionate about building practical applications, exploring Artificial Intelligence, and solving real-world problems through technology.
+Interested in Full Stack Development, Artificial Intelligence, Machine Learning, and building practical software solutions.
 
-- 🎓 Computer Science & Engineering student at Dhanekula Institute of Engineering & Technology
-- 💻 Interested in Full Stack Development, Python, AI and Machine Learning
-- 🌱 Currently improving my problem-solving and software development skills
-- 🚀 Building practical projects and learning through hands-on experience
-- 🤝 Interested in collaborating on meaningful technology projects
+[Portfolio](https://devisriprasaduddanti.netlify.app/) • [LinkedIn](ADD_YOUR_LINKEDIN_URL)
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Information Technology at Dhanekula Institute of Engineering & Technology.
+- 💻 Focused on Python, Java, JavaScript, and full-stack development.
+- 🔧 Exploring REST APIs, database management, AI, and machine learning.
+- 🚀 Interested in developing real-world applications and solving practical problems.
+- 📚 Continuously improving my programming, problem-solving, and software development skills.
 
 ### 🛠️ Technical Skills
 
-**Programming:** Python, Java, JavaScript
+**Languages:** Python, Java, JavaScript, SQL
 
 **Frontend:** HTML, CSS, React
 
-**Backend:** Node.js, Express.js
+**Backend:** Node.js, Express.js, REST APIs
 
 **Databases:** MySQL, MongoDB, Oracle
 
-**Tools:** Git, GitHub, VS Code, Postman
+**AI/ML:** NumPy, Pandas, TensorFlow.js, OpenCV
 
-**AI/ML:** NumPy, Pandas, OpenCV, TensorFlow.js
+**Tools:** Git, GitHub, VS Code, Postman, MySQL Workbench
 
 ### 🚀 Featured Projects
 
-- **Attendance and Leave Tracking System** – Full-stack application using React, Node.js, Express and MySQL.
-- **Driver Safety System** – Computer vision project using Python and OpenCV.
-- **Professional Portfolio** – Personal portfolio showcasing my technical skills and projects.
-- **Machine Learning Projects** – Exploring data analysis and machine learning techniques.
+- **Attendance and Leave Tracking System**  
+  Full-stack application for managing learner attendance, leave applications, batches, and role-based access using React, Node.js, Express.js, and MySQL.
+
+- **Driver Safety System**  
+  Computer vision-based application for monitoring driver drowsiness and distraction using Python and computer vision technologies.
+
+- **Sudoku Solver Web Application**  
+  Interactive web application combining computer vision and machine learning to detect and solve Sudoku puzzles.
+
+- **AI JARVIS Assistant**  
+  Python-based voice assistant designed to perform tasks through voice commands and speech interaction.
+
+- **Machine Learning Malware Detection**  
+  Final-year project exploring machine learning approaches for malware detection in cloud portable executable files.
 
 ### 🏆 Achievements
 
 - Recognised as a Top 5 Performer in Batch 1 at Calibo AI Academy.
-- Participated in technical hackathons and collaborative projects.
-- Completed hands-on training in AI, GenAI and data analytics.
+- Participated in technical hackathons and collaborative development activities.
+- Completed hands-on training in AI, Generative AI, and data analytics.
 
-### 📫 Connect with Me
+### 📫 Connect With Me
 
-- GitHub: https://github.com/Devisriprasad75
-- Portfolio: https://devisriprasaduddanti.netlify.app/
+- Portfolio: [https://devisriprasaduddanti.netlify.app/](https://devisriprasaduddanti.netlify.app/)
+- GitHub: [https://github.com/Devisriprasad75](https://github.com/Devisriprasad75)
 - LinkedIn: [Add your LinkedIn profile URL]
-
----
-
-⭐ Always learning, building and improving!
